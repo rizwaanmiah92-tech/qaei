@@ -1,0 +1,51 @@
+Basic assessment | LHR-BOS | Airbus A321neo | 730 legs/year
+Population grid: 2015 | Contrail weather: 2019 | Monetary basis: 2024 USD
+Global population: 7,349,320,558 | Estimated age 30+: 4,777,058,363
+BAU = conventional jet fuel. Positive costs are damages. The three maps show BAU.
+
+Quantity                                                                         BAU                 SAF
+Cruise fuel burn [kg/year]                                             11060652.8222       11060652.8222
+Cruise CO2 [kg/year]                                                    34951662.918        34951662.918
+Cruise NOx as NO2 [kg/year]                                            157510.625782       149635.094493
+Cruise nvPM number [particles/year]                                1.91815084841e+21   9.59075424204e+20
+Cruise nvPM mass [kg/year]                                              70.213295243        undetermined
+Cruise SO2 [kg/year]                                                   13007.3277189                   0
+Cruise sulphate [kg/year]                                              398.183501598                   0
+Global ozone burden change [Tg]                                    0.000386268428317   0.000366955006901
+Population-weighted surface ozone change [ppbv]                    4.36202182774e-05   4.14392073636e-05
+Population-weighted surface PM2.5 change [ug/m3]                   4.50337690917e-06   4.27820806371e-06
+Ozone respiratory mortality [expected deaths/year]                     1.33785660667       1.27096375818
+PM2.5 all-cause mortality [expected deaths/year]                        1.4984229466       1.42350179767
+Climate impact, CO2 [t CO2e/year, GWP100]                               34951.662918        34951.662918
+Climate impact, NOx [t CO2e/year, GWP100]                              5465.61871464        5192.3377789
+Climate impact, Contrails [t CO2e/year, GWP100]                       -1445.17312657      -1445.17312657
+Climate impact, CO2 + NOx [t CO2e/year, GWP100]                        40417.2816327       40144.0006969
+Climate impact, total [t CO2e/year, GWP100]                            38972.1085061       38698.8275704
+Contrails, net warming [% of all annual legs]                          41.6438356164       41.6438356164
+Contrails, net cooling [% of all annual legs]                          52.0547945205       52.0547945205
+Contrails, net zero [% of all annual legs]                             6.30136986301       6.30136986301
+CO2 climate cost [2024 USD/year]                                       7899075.81947       7899075.81947
+NOx climate cost [2024 USD/year]                                       1235229.82951       1173468.33803
+Contrails climate cost [2024 USD/year]                                -326609.126606      -326609.126606
+Ozone health cost [2024 USD/year]                                      22776480.5253       21637656.1899
+PM2.5 health cost [2024 USD/year]                                      25510059.0689       24234556.0883
+Climate cost [2024 USD/year]                                           8807696.52238        8745935.0309
+Air quality cost [2024 USD/year]                                       48286539.5943       45872212.2782
+Total environmental cost [2024 USD/year]                               57094236.1166       54618147.3091
+Environmental cost per available seat-km [2024 USD/ASK]              0.0724608298811     0.0693183156441
+Climate share of total environmental cost [%]                          15.4265949095       16.0128738556
+Fuel spend, separate from environmental cost [2024 USD/year]            8787485.1512       17574970.3024
+
+Switch from BAU to SAF, using the coursework price multiple
+Avoided environmental damage [2024 USD/year] = 2476088.80751
+Additional fuel spend [2024 USD/year] = 8787485.1512
+Net benefit after fuel premium [2024 USD/year] = -6311396.34368
+Break-even additional price [2024 USD/kg fuel] = 0.223864616974
+
+Annual mean surface ozone is a proxy for annual mean daily maximum 8-hour ozone (MDA8).
+A uniform 65% age-30+ share applies to the 2015 gridded population.
+Both health endpoints use one US-reference VSL from the Tutorial 4 slide 13 example.
+The basic comparison holds fuel burn, combustion CO2 and contrail forcing fixed for SAF.
+The composition archives resolve the NOx perturbation. Direct soot and sulphate exposure and lifecycle CO2 are outside this estimate.
+The particle-number reduction alone leaves SAF nvPM mass undetermined.
+The conventional fuel price uses a European 2024 reference as a proxy for the route's purchase price.

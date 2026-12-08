@@ -1,0 +1,295 @@
+{
+  "route": "LHR-BOS",
+  "aircraft": "Airbus A321neo",
+  "annual_one_way_flights": 730,
+  "annual_available_seat_km": 787932407.2094157,
+  "contrail_reference_year": 2019,
+  "flight_percentages": {
+    "warming": 41.64383561643836,
+    "cooling": 52.054794520547944,
+    "zero": 6.301369863013699
+  },
+  "population_2015": 7349320558.344232,
+  "population_30_plus_estimate": 4777058362.923751,
+  "parameters": {
+    "age_30_plus_fraction": 0.65,
+    "pm_all_cause_baseline_deaths_per_person_year": 0.007,
+    "pm_beta_per_ug_m3": 0.005826890812397583,
+    "ozone_respiratory_baseline_deaths_per_person_year": 0.00049,
+    "ozone_beta_per_ppbv": 0.011332868530700327,
+    "nox_gwp100_kg_co2e_per_kg_no2": 30.73913043478261,
+    "vsl_usd_2006": 7400000,
+    "tutorial_income_ratio": 1.86,
+    "tutorial_deflator_ratio": 1.49,
+    "income_elasticity": 0.7,
+    "vsl_usd_2024": 17024605.18698783,
+    "scc_usd_2024_per_tco2e": 226.0,
+    "saf_nox_fraction": 0.95,
+    "saf_particle_number_fraction": 0.5,
+    "saf_price_multiple": 2.0,
+    "conventional_fuel_eur_2024_per_tonne": 734.0,
+    "usd_per_eur_2024": 1.0824,
+    "conventional_fuel_usd_2024_per_kg": 0.7944816000000001,
+    "emission_latitude_bands": [
+      {
+        "south_deg": 40,
+        "north_deg": 60,
+        "fuel_fraction": 1.0,
+        "gwp100_per_kg_n": 101
+      }
+    ],
+    "ozone_risk_per_10_ppbv_with_95ci": [
+      1.12,
+      1.08,
+      1.16
+    ],
+    "pm_risk_per_10_ug_m3_with_95ci": [
+      1.06,
+      1.02,
+      1.11
+    ],
+    "vsl_weibull_shape": 1.6131451375019368,
+    "vsl_weibull_scale_usd_2024": 19002546.980515722,
+    "central_discount_rate_percent": 2.0
+  },
+  "assumptions": [
+    "Sets 1–3 supply the route emissions, NOx-driven concentration fields and signed contrail forcing.",
+    "Fuel burn, combustion CO2 and contrail forcing are equal for both fuels. SAF particle mass is undetermined.",
+    "Direct soot and sulphate exposure, lifecycle CO2 and SAF-induced contrail changes are outside this valuation.",
+    "The cruise NOx climate response uses the latitude of emission and a constant NOx index along the route.",
+    "Annual mean surface ozone approximates annual mean daily maximum 8-hour ozone.",
+    "Ages 30+ account for 65% of each cell. The tutorial baseline mortality rates apply to the no-route population.",
+    "Ozone respiratory and PM2.5 all-cause impacts are valued as separate endpoints and may overlap.",
+    "US cohort risks and a common US-reference VSL are transferred worldwide.",
+    "The comparison uses the same sampled risk slopes and VSL in both fuels and at every discount rate.",
+    "The three inputs are sampled independently. Each discount rate is a separate policy scenario."
+  ],
+  "bau": {
+    "annual_cruise_inventory": {
+      "fuel_burn_kg": 11060652.822161686,
+      "co2_kg": 34951662.91803093,
+      "water_vapour_kg": 13715209.49948049,
+      "so2_kg": 13007.327718862141,
+      "sulphate_kg": 398.18350159782096,
+      "nox_kg_no2_basis": 157510.62578200872,
+      "nvpm_mass_kg": 70.21329524302755,
+      "nvpm_number_particles": 1.9181508484082117e+21
+    },
+    "global_ozone_change_tg": 0.0003862684283166664,
+    "population_weighted_ozone_change_ppbv": 4.362021827744743e-05,
+    "population_weighted_pm25_change_ug_m3": 4.503376909166703e-06,
+    "attributable_deaths_per_year": {
+      "ozone": 1.1571362039781938,
+      "pm25": 0.8774730381720678
+    },
+    "annual_gwp100_tco2e": {
+      "co2": 34951.66291803093,
+      "nox": 4841.739670777398,
+      "contrails": -1445.1731265749356
+    },
+    "total_annual_gwp100_tco2e": 38348.229462233394,
+    "annual_climate_cost_usd_2024": {
+      "co2": 7899075.8194749905,
+      "nox": 1094233.165595692,
+      "contrails": -326609.12660593545
+    },
+    "annual_health_cost_usd_2024": {
+      "ozone": 19699787.020298563,
+      "pm25": 14938632.037106154
+    },
+    "total_climate_cost_usd_2024": 8666699.858464748,
+    "total_health_cost_usd_2024": 34638419.05740472,
+    "total_environmental_cost_usd_2024": 43305118.91586947,
+    "environmental_cost_usd_2024_per_available_seat_km": 0.054960449043137134,
+    "climate_share_of_environmental_cost_percent": 20.013107169390025
+  },
+  "saf": {
+    "annual_cruise_inventory": {
+      "fuel_burn_kg": 11060652.822161686,
+      "co2_kg": 34951662.91803093,
+      "water_vapour_kg": 13715209.49948049,
+      "so2_kg": 0.0,
+      "sulphate_kg": 0.0,
+      "nox_kg_no2_basis": 149635.09449290828,
+      "nvpm_mass_kg": null,
+      "nvpm_number_particles": 9.590754242041058e+20
+    },
+    "global_ozone_change_tg": 0.00036695500690083307,
+    "population_weighted_ozone_change_ppbv": 4.143920736357506e-05,
+    "population_weighted_pm25_change_ug_m3": 4.278208063708368e-06,
+    "attributable_deaths_per_year": {
+      "ozone": 1.0992793723399834,
+      "pm25": 0.8335993846424992
+    },
+    "annual_gwp100_tco2e": {
+      "co2": 34951.66291803093,
+      "nox": 4599.652687238528,
+      "contrails": -1445.1731265749356
+    },
+    "total_annual_gwp100_tco2e": 38106.14247869453,
+    "annual_climate_cost_usd_2024": {
+      "co2": 7899075.8194749905,
+      "nox": 1039521.5073159074,
+      "contrails": -326609.12660593545
+    },
+    "annual_health_cost_usd_2024": {
+      "ozone": 18714797.304288007,
+      "pm25": 14191700.407654554
+    },
+    "total_climate_cost_usd_2024": 8611988.200184962,
+    "total_health_cost_usd_2024": 32906497.71194256,
+    "total_environmental_cost_usd_2024": 41518485.912127525,
+    "environmental_cost_usd_2024_per_available_seat_km": 0.05269295377654494,
+    "climate_share_of_environmental_cost_percent": 20.74253916294526
+  },
+  "fuel_comparison": {
+    "avoided_environmental_damage_usd_2024": 1786633.0037419423,
+    "bau_fuel_spend_usd_2024": 8787485.151195534,
+    "saf_fuel_spend_usd_2024": 17574970.302391067,
+    "incremental_fuel_spend_usd_2024": 8787485.151195534,
+    "net_benefit_after_premium_usd_2024": -7000852.147453591,
+    "break_even_premium_usd_2024_per_kg": 0.16153052016623773,
+    "break_even_vsl_at_central_risks_usd_2024": 85842247.56731689
+  },
+  "uncertainty": {
+    "draws": 20000,
+    "seed": 42,
+    "mortality_per_year": {
+      "bau": {
+        "ozone": {
+          "p2.5": 0.7942147891622813,
+          "median": 1.1568172273585429,
+          "p97.5": 1.5251280872856188
+        },
+        "pm25": {
+          "p2.5": 0.23923477493386291,
+          "median": 0.8780384426763918,
+          "p97.5": 1.5204429983312604
+        }
+      },
+      "saf": {
+        "ozone": {
+          "p2.5": 0.754504039604255,
+          "median": 1.0989763445631353,
+          "p97.5": 1.4488716456775177
+        },
+        "pm25": {
+          "p2.5": 0.22727303606667887,
+          "median": 0.8341365189195185,
+          "p97.5": 1.444420843547873
+        }
+      }
+    },
+    "avoided_health_damage_usd_per_year": {
+      "p2.5": 191540.3113978817,
+      "median": 1503626.5183451995,
+      "p97.5": 4561079.111999547
+    },
+    "discount_scenarios": [
+      {
+        "discount_rate_percent": 1.5,
+        "scc_usd_2024_per_tonne": 404.42105263157896,
+        "bau_damage_usd_per_year": {
+          "p2.5": 19339637.03479627,
+          "median": 45581353.96141459,
+          "p97.5": 106730383.62482107
+        },
+        "saf_damage_usd_per_year": {
+          "p2.5": 19050191.650687195,
+          "median": 43979822.3703582,
+          "p97.5": 102071399.44011034
+        },
+        "avoided_climate_damage_usd_per_year": 97905.07271119181,
+        "avoided_total_damage_usd_per_year": {
+          "p2.5": 289445.38410907355,
+          "median": 1601531.5910563914,
+          "p97.5": 4658984.184710739
+        },
+        "net_benefit_usd_per_year": {
+          "p2.5": -8498039.76708646,
+          "median": -7185953.560139142,
+          "p97.5": -4128500.9664847944
+        },
+        "break_even_premium_usd_per_kg": {
+          "p2.5": 0.026168924091815458,
+          "median": 0.14479539470287697,
+          "p97.5": 0.4212214468368234
+        },
+        "positive_net_draws": 5,
+        "positive_net_fraction": 0.00025
+      },
+      {
+        "discount_rate_percent": 2.0,
+        "scc_usd_2024_per_tonne": 226.0,
+        "bau_damage_usd_per_year": {
+          "p2.5": 12497505.56758726,
+          "median": 38739222.49420558,
+          "p97.5": 99888252.15761206
+        },
+        "saf_damage_usd_per_year": {
+          "p2.5": 12251253.597909596,
+          "median": 37180884.317580596,
+          "p97.5": 95272461.38733272
+        },
+        "avoided_climate_damage_usd_per_year": 54711.65827978366,
+        "avoided_total_damage_usd_per_year": {
+          "p2.5": 246251.9696776654,
+          "median": 1558338.176624983,
+          "p97.5": 4615790.770279331
+        },
+        "net_benefit_usd_per_year": {
+          "p2.5": -8541233.181517867,
+          "median": -7229146.97457055,
+          "p97.5": -4171694.3809162024
+        },
+        "break_even_premium_usd_per_kg": {
+          "p2.5": 0.022263782584718908,
+          "median": 0.1408902531957804,
+          "p97.5": 0.41731630532972686
+        },
+        "positive_net_draws": 5,
+        "positive_net_fraction": 0.00025
+      },
+      {
+        "discount_rate_percent": 2.5,
+        "scc_usd_2024_per_tonne": 142.73684210526315,
+        "bau_damage_usd_per_year": {
+          "p2.5": 9304510.882889722,
+          "median": 35546227.80950804,
+          "p97.5": 96695257.47291452
+        },
+        "saf_damage_usd_per_year": {
+          "p2.5": 9078415.839946715,
+          "median": 34008046.55961771,
+          "p97.5": 92099623.62936985
+        },
+        "avoided_climate_damage_usd_per_year": 34554.73154512652,
+        "avoided_total_damage_usd_per_year": {
+          "p2.5": 226095.04294300824,
+          "median": 1538181.249890326,
+          "p97.5": 4595633.843544673
+        },
+        "net_benefit_usd_per_year": {
+          "p2.5": -8561390.108252525,
+          "median": -7249303.901305208,
+          "p97.5": -4191851.3076508604
+        },
+        "break_even_premium_usd_per_kg": {
+          "p2.5": 0.02044138321474052,
+          "median": 0.13906785382580203,
+          "p97.5": 0.4154939059597484
+        },
+        "positive_net_draws": 5,
+        "positive_net_fraction": 0.00025
+      }
+    ]
+  },
+  "basic_fuel_comparison": {
+    "avoided_environmental_damage_usd_2024": 2476088.807511747,
+    "bau_fuel_spend_usd_2024": 8787485.151195534,
+    "saf_fuel_spend_usd_2024": 17574970.302391067,
+    "incremental_fuel_spend_usd_2024": 8787485.151195534,
+    "net_benefit_after_premium_usd_2024": -6311396.343683787,
+    "break_even_premium_usd_2024_per_kg": 0.22386461697365
+  }
+}

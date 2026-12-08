@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "aircraft_engines_airports": "QAEI Tutorial 01 Full.pdf, pages 16-22",
+    "load_factors_and_dataset_codes": "2026 QAEI coursework specification - v3.pdf, page 1",
+    "earth_radius_and_gas_constants": "Lecture 1 - Performance Modelling(1) (1).pdf, page 1"
+  },
+  "engine_mode_order": ["takeoff", "climb_out", "approach", "idle"],
+  "engine_flow_basis": "Per engine. Divide whole-aircraft cruise fuel flow by engine count before an engine EI interpolation.",
+  "airports": {
+    "STN": {"name": "London Stansted", "latitude_dms": [51, 53, 6, "N"], "longitude_dms": [0, 14, 6, "E"]},
+    "BER": {"name": "Berlin Brandenburg", "latitude_dms": [52, 22, 0, "N"], "longitude_dms": [13, 30, 12, "E"]},
+    "LAX": {"name": "Los Angeles", "latitude_dms": [33, 56, 33, "N"], "longitude_dms": [118, 24, 29, "W"]},
+    "JMK": {"name": "Mykonos", "latitude_dms": [37, 26, 6, "N"], "longitude_dms": [25, 20, 53, "E"]},
+    "LHR": {"name": "London Heathrow", "latitude_dms": [51, 28, 39, "N"], "longitude_dms": [0, 27, 41, "W"]},
+    "BOS": {"name": "Boston Logan", "latitude_dms": [42, 21, 47, "N"], "longitude_dms": [71, 0, 23, "W"]}
+  },
+  "scenarios": {
+    "budget": {
+      "origin": "STN", "destination": "BER", "dataset_code_v3": "EUR", "load_factor": 0.99,
+      "aircraft": {
+        "name": "Boeing 737 MAX 8", "source_page": 16,
+        "max_takeoff_mass_kg": 82600, "fuel_capacity_kg": 20700,
+        "cruise_mach": 0.79, "range_km": 6500, "cruise_ceiling_ft": 41000,
+        "seats": 178, "cruise_lift_to_drag": 18, "wingspan_m": 35.92
+      },
+      "engine": {
+        "name": "CFM International LEAP-1B27", "source_page": 19, "count": 2,
+        "icao_edb_uid": "01P20CM136", "bypass_ratio": 8.3, "overall_pressure_ratio": 40.5,
+        "rated_thrust_per_engine_kn": 124.7,
+        "fuel_flow_kg_s_per_engine": [1.014, 0.826, 0.273, 0.095],
+        "NOx_EI_g_kg_fuel": [55.26, 23.26, 11.59, 4.59],
+        "nvPM_mass_EI_mg_kg_fuel": [0.0, 0.0, 3.2, 0.2],
+        "nvPM_number_EI_particles_kg_fuel": [2.80e10, 2.62e10, 1.11e14, 2.00e13],
+        "notes": "Retain the two tabulated zero nvPM mass entries; any treatment needed for logarithmic interpolation must be justified separately."
+      }
+    },
+    "premium": {
+      "origin": "LAX", "destination": "JMK", "dataset_code_v3": "LONG", "load_factor": 0.60,
+      "aircraft": {
+        "name": "Gulfstream G650ER", "source_page": 18,
+        "max_takeoff_mass_kg": 47000, "fuel_capacity_kg": 21900,
+        "cruise_mach": 0.88, "range_km": 13900, "cruise_ceiling_ft": 51000,
+        "seats": 19, "cruise_lift_to_drag": 17, "wingspan_m": 30.35
+      },
+      "engine": {
+        "name": "Rolls-Royce BR700-725A1-12", "source_page": 20, "count": 2,
+        "icao_edb_uid": "01P11BR016", "bypass_ratio": 4.4, "overall_pressure_ratio": 26.2,
+        "rated_thrust_per_engine_kn": 75.7,
+        "fuel_flow_kg_s_per_engine": [0.789, 0.650, 0.221, 0.085],
+        "NOx_EI_g_kg_fuel": [16.92, 13.32, 7.81, 3.38],
+        "nvPM_mass_EI_mg_kg_fuel": [216.7, 227.3, 20.8, 22.4],
+        "nvPM_number_EI_particles_kg_fuel": [1.13e15, 1.65e15, 1.09e15, 1.34e15]
+      }
+    },
+    "legacy": {
+      "origin": "LHR", "destination": "BOS", "dataset_code_v3": "ATLANTIC", "load_factor": 0.80,
+      "aircraft": {
+        "name": "Airbus A321neo", "source_page": 17,
+        "max_takeoff_mass_kg": 97000, "fuel_capacity_kg": 26300,
+        "cruise_mach": 0.78, "range_km": 7400, "cruise_ceiling_ft": 40000,
+        "seats": 206, "cruise_lift_to_drag": 20, "wingspan_m": 35.80
+      },
+      "engine": {
+        "name": "Pratt & Whitney PW1130G-JM", "source_page": 21, "count": 2,
+        "icao_edb_uid": "01P22PW165", "bypass_ratio": 11.6, "overall_pressure_ratio": 38.1,
+        "rated_thrust_per_engine_kn": 147.3,
+        "fuel_flow_kg_s_per_engine": [1.023, 0.839, 0.279, 0.099],
+        "NOx_EI_g_kg_fuel": [28.88, 22.01, 10.79, 5.74],
+        "nvPM_mass_EI_mg_kg_fuel": [37.7, 31.4, 0.4, 2.7],
+        "nvPM_number_EI_particles_kg_fuel": [3.12e14, 4.01e14, 4.07e13, 3.25e14]
+      }
+    }
+  },
+  "remaining_inputs": [
+    "Supply an emissions configuration with cruise conditions, mass and fuel assumptions to extend a geometry-only run. The bundled configuration covers Heathrow-Boston.",
+    "Run the basic GEOS-Chem composition calculation with the matching case and baseline."
+  ]
+}

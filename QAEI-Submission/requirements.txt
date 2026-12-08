@@ -1,0 +1,5 @@
+# Dependencies for main.py. The notebook also uses ipykernel.
+numpy==2.3.5
+h5py==3.16.0
+matplotlib==3.10.8
+cartopy==0.25.0

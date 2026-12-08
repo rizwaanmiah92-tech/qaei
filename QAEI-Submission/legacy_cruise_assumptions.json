@@ -1,0 +1,28 @@
+{
+  "scenario": "legacy",
+  "status": "Selected Heathrow-Boston route with working cruise assumptions",
+  "operating_empty_mass_kg": 50100,
+  "mass_per_passenger_with_bags_kg": 100,
+  "additional_freight_kg": 0,
+  "fuel_remaining_at_cruise_end_kg": 2500,
+  "cruise_altitude_m": 11000,
+  "cruise_temperature_k": 216.65,
+  "cruise_pressure_pa": 22632.06,
+  "specific_humidity_kg_kg": 0,
+  "fuel_lower_heating_value_j_kg": 43200000,
+  "overall_efficiency": 0.30,
+  "co2_ei_kg_per_kg_fuel": 3.16,
+  "water_ei_kg_per_kg_fuel": 1.24,
+  "fuel_sulphur_mass_fraction": 0.0006,
+  "sulphur_fraction_to_so2": 0.98,
+  "input_sources": {
+    "operating_empty_mass_kg": "Estimated using Tutorial 1 Full, slides 7 and 17. Subtract 26,300 kg of fuel capacity and 206 seats at 100 kg per passenger with bags from the A321neo's 97,000 kg maximum takeoff mass.",
+    "mass_per_passenger_with_bags_kg": "Tutorial 1 Full, slide 7. Use the tutorial's passenger mass with the v3 legacy load factor of 80%.",
+    "additional_freight_kg": "Working assumption of passenger and baggage payload only.",
+    "fuel_remaining_at_cruise_end_kg": "Working 2.5-tonne allowance for fuel still on board for descent and reserve. Its effect on cruise burn is shown in the worked notes.",
+    "cruise_altitude_temperature_and_pressure": "Tutorial 1 Full, slide 6, uses -56.5 degrees C (216.65 K) for the simple cruise model. The fixed 11 km altitude is a working assumption; the matching ISA pressure is from NASA/TM-2005-213659, Appendix A, table A1. https://ntrs.nasa.gov/api/citations/20050207438/downloads/20050207438.pdf",
+    "specific_humidity_kg_kg": "Dry reference calculation from Tutorial 1 Full, slide 10. Humidity is the mass of water vapour divided by total moist-air mass.",
+    "fuel_lower_heating_value_j_kg_and_overall_efficiency": "Tutorial 1 Full, slide 7. Constant fuel lower heating value 43.2 MJ/kg and overall efficiency 0.30.",
+    "combustion_emissions_indices": "Tutorial 1 Full, slide 8. The sulphur diagnostic uses the tutorial's 600 ppm example and a sulphate mass basis for the 2% branch."
+  }
+}
