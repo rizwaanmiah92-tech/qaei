@@ -1,7 +1,4 @@
 """First assessed-model stage: route geometry and conditional cruise time.
-
-Given values live in scenario_data.json. Working assumptions are passed
-separately, so a source data card is never mistaken for an operating condition.
 """
 
 import json
