@@ -1,4 +1,4 @@
-"""Regression checks for the tutorial method and the provisional legacy run."""
+"""Tests for the tutorial emissions method and legacy airline scenario."""
 
 import json
 import math
