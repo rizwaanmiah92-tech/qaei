@@ -1,7 +1,7 @@
 # Heathrow–Boston aviation environmental impact assessment
 
 This project estimates the annual cruise emissions, climate impact and air-quality damage of one daily Airbus A321neo round trip between London Heathrow and Boston Logan. It compares conventional jet fuel with the sustainable aviation fuel (SAF) scenario in Imperial's AERO70042 coursework, version 3. The assessment uses 730 one-way legs and reports costs in 2024 US dollars.
-
+Open [QAEI_Cruise_Emissions.ipynb](./QAEI_Cruise_Emissions.ipynb) for the assessment. Sections 1–11 cover the basic model. Section 12 tests whether the environmental benefits of SAF justify the extra fuel cost. The appendix contains optional tutorial checks.
 ## Reproduce the results
 
 Use Python 3.12 with the packages in `requirements.txt`. In an activated environment, run the following from the directory that contains `main.py`:
