@@ -1,5 +1,4 @@
-"""First assessed-model stage: route geometry and conditional cruise time.
-"""
+""" Calculate route distance and cruise time."""
 
 import json
 import math
