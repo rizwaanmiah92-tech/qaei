@@ -1,8 +1,8 @@
-"""Inspect the supplied files by content, preserving their original bytes.
+"""
+Check the availability and validity of the supplied input datasets.
 
 Run: python3 audit_inputs.py path/to/data --output checks/input_audit.json
 The data directory must contain Emissions/ and GC_Output/.
-This reports evidence and blockers; it does not calculate airline impacts.
 """
 
 import argparse
