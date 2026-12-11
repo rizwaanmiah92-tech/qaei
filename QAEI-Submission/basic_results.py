@@ -87,7 +87,7 @@ def format_numerical_results(report, assessment_name="Basic assessment"):
 
 def run_basic_impacts(mission, annual, composition, contrails, *, population_path,
                       fuel_grid_dir, composition_dir, results_dir):
-    """Use outputs from this run of Sets 1–3, then publish the basic results together."""
+    """Calculate and save the basic environmental impacts using outputs from Sets 1–3."""
     if composition["status"] != "Complete":
         raise ValueError("Complete Set 2 before calculating impacts. " + " ".join(composition["issues"]))
     if (mission["route"] != composition["route"] or mission["route"] != contrails["route"]
