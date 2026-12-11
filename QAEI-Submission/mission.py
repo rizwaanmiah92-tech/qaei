@@ -35,11 +35,7 @@ def airport_coordinates(airport):
 
 
 def cruise_mission(origin, destination, mach, temperature_k):
-    """Return distance and flight time for a direct, constant-Mach flight.
-
-    The clean slide gives the first three inputs. Temperature is an explicit
-    fourth input here because Mach alone cannot determine true airspeed.
-    No wind, climb, descent, taxi or route detour is represented.
+    """Cruise temperature is required to calculate true airspeed from Mach number.
     """
     distance_m = great_circle_distance_m(*origin, *destination)
     speed_m_s = cruise_speed_m_s(mach, temperature_k)
@@ -48,7 +44,7 @@ def cruise_mission(origin, destination, mach, temperature_k):
 
 
 def scenario_mission(data, scenario_key, temperature_k=None, days_per_year=365):
-    """Calculate known geometry first; time is added only with a temperature."""
+    """ Calculate route distance and cruise time when temperature is provided."""
     if isinstance(days_per_year, bool) or not isinstance(days_per_year, int) or days_per_year <= 0:
         raise ValueError("Operating days must be a positive integer.")
     scenario = data["scenarios"][scenario_key]
